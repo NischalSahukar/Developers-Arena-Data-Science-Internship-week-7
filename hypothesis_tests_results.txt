@@ -1,0 +1,33 @@
+
+STATISTICAL BUSINESS ANALYSIS
+=============================
+
+Dataset: sales_data (1).csv
+Observations: 100
+
+ONE-SAMPLE T-TEST
+Target: 4675.0
+T-statistic: 11.878413624747871
+P-value: 9.339373283740969e-21
+Conclusion: Significant
+
+INDEPENDENT T-TEST
+T-statistic: -0.374774650712303
+P-value: 0.7096254032191105
+Conclusion: Not significant or unavailable
+
+ANOVA
+F-statistic: 2.164363429897842
+P-value: 0.09723678084980039
+Conclusion: Not significant or unavailable
+
+CONFIDENCE INTERVAL
+Mean: 123650.48
+Lower Bound: 103776.34767158539
+Upper Bound: 143524.6123284146
+Margin of Error: 19874.13232841461
+
+REGRESSION
+R-squared: 0.8629715535612295
+RMSE: 38244.39163252522
+MAE: 29724.686436426873
